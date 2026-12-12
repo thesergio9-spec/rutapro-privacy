@@ -2,37 +2,131 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Política de Privacidad – RutaPro</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; color: #222; }
         h1 { color: #333; }
-        h2 { color: #555; }
+        h2 { color: #555; margin-top: 28px; }
+        li { margin-bottom: 6px; }
+        .fecha { color: #666; }
+        footer { margin-top: 40px; font-size: 13px; color: #666; }
     </style>
 </head>
 <body>
     <h1>Política de Privacidad – RutaPro</h1>
-    <p><strong>Última actualización:</strong> 13 de febrero de 2026</p>
-    <p>RutaPro es una aplicación diseñada para ayudar a conductores y camioneros a organizar sus viajes y gastos. La privacidad de nuestros usuarios es nuestra prioridad.</p>
-    
-    <h2>1. Datos recopilados</h2>
-    <p>RutaPro almacena de forma local en su dispositivo la información que usted ingresa: registros de viajes, gastos, peajes e información del vehículo. Estos datos son privados y residen en la memoria protegida de la aplicación.</p>
-    
-    <h2>2. Uso de Google Drive (Sincronización en la Nube)</h2>
-    <p>RutaPro ofrece una función opcional de Sincronización en la Nube mediante la Google Drive API.</p>
+    <p class="fecha"><strong>Última actualización:</strong> 12 de diciembre de 2026</p>
+    <p>RutaPro es una aplicación para conductores y camioneros que permite registrar viajes,
+       días libres, jornadas pasivas, peajes y gastos, y generar reportes en PDF o Excel.
+       La privacidad de nuestros usuarios es nuestra prioridad: la app está diseñada para
+       funcionar sin conexión y sin recolectar datos en servidores propios.</p>
+
+    <h2>1. Responsable del tratamiento</h2>
+    <p>RutaPro es desarrollada y operada por <strong>Sergio Romero E.</strong>, desarrollador
+       independiente, Chile. Para cualquier consulta sobre esta política o sobre tus datos,
+       el correo de contacto es <strong>soloappx@gmail.com</strong>.</p>
+
+    <h2>2. Datos que se guardan en tu teléfono</h2>
+    <p>RutaPro almacena de forma local en tu dispositivo la información que tú ingresas:</p>
     <ul>
-        <li><strong>Acceso limitado:</strong> La aplicación solo solicita acceso a su propia "Carpeta de datos de aplicación" (appdata) en Google Drive. RutaPro NO puede ver, acceder ni modificar sus archivos personales, fotos o cualquier otro documento en su cuenta de Drive.</li>
-        <li><strong>Finalidad:</strong> Los datos se suben únicamente para permitir el respaldo y la restauración de la información del usuario en caso de cambio de dispositivo o reinstalación.</li>
-        <li><strong>Control del usuario:</strong> Esta función es opcional y solo se activa si el usuario vincula su cuenta de Google y habilita la sincronización.</li>
+        <li>Registros de viajes: origen y destino, fechas y horas, equipo, cliente, carga y valores.</li>
+        <li>Días libres y jornadas pasivas.</li>
+        <li>Gastos y peajes de ruta.</li>
+        <li>Perfil del conductor: nombre, RUT o identificación y patente del vehículo.</li>
+        <li>Preferencias de la app: tema, color de acento y tamaño de texto.</li>
+        <li>Archivos que tú eliges importar o exportar (respaldos JSON, PDF, Excel).</li>
+    </ul>
+    <p>Estos datos residen en el almacenamiento privado de la aplicación en tu teléfono.
+       RutaPro no los envía a servidores propios ni a terceros, salvo la sincronización
+       opcional con tu propia cuenta de Google Drive descrita en el punto 3.</p>
+
+    <h2>3. Cuenta de Google y sincronización (opcional)</h2>
+    <p>La sincronización en la nube es una función <strong>opcional</strong>. Solo se activa si
+       tú vinculas tu cuenta de Google y habilitas la sincronización desde Configuración.</p>
+    <ul>
+        <li><strong>Datos de la cuenta:</strong> al iniciar sesión, Google entrega a la app tu
+            nombre, correo electrónico y foto de perfil, que se usan únicamente para identificarte
+            dentro de la app y mostrar el estado de la sincronización.</li>
+        <li><strong>Acceso limitado a Drive:</strong> la aplicación solo solicita acceso a su propia
+            "Carpeta de datos de aplicación" (<code>appdata</code>) en Google Drive. RutaPro NO puede
+            ver, acceder ni modificar tus archivos personales, fotos u otros documentos de tu Drive.</li>
+        <li><strong>Finalidad:</strong> los datos se suben únicamente para respaldar y restaurar tu
+            información en caso de cambio de dispositivo o reinstalación.</li>
+        <li><strong>Tokens:</strong> el permiso de acceso que otorga Google se guarda de forma local
+            en el teléfono y puedes revocarlo cuando quieras desvinculando la cuenta en la app o
+            desde la configuración de seguridad de tu cuenta de Google.</li>
     </ul>
 
-    <h2>3. Cumplimiento de la Política de Datos de Google</h2>
-    <p>El uso y la transferencia por parte de RutaPro a cualquier otra aplicación de la información recibida de las APIs de Google se adherirá a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluidos los requisitos de Uso Limitado.</p>
+    <h2>4. Cumplimiento de la Política de Datos de Google</h2>
+    <p>El uso y la transferencia por parte de RutaPro a cualquier otra aplicación de la información
+       recibida de las APIs de Google se adherirá a la
+       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+       incluidos los requisitos de Uso Limitado (Limited Use).</p>
 
-    <h2>4. Compartición de datos</h2>
-    <p>No vendemos, intercambiamos ni transferimos sus datos a terceros. Toda la información es gestionada exclusivamente entre la aplicación y el almacenamiento privado del usuario (Local o Google Drive).</p>
+    <h2>5. Funciones que RutaPro no utiliza</h2>
+    <p>Para que no haya dudas, RutaPro:</p>
+    <ul>
+        <li>No muestra publicidad ni usa SDKs de publicidad.</li>
+        <li>No incluye herramientas de analítica ni de seguimiento de terceros.</li>
+        <li>No accede a tu ubicación GPS, contactos, micrófono, cámara ni fotos.</li>
+        <li>No vende, arrienda ni comparte tus datos con terceros con fines comerciales.</li>
+    </ul>
 
-    <h2>5. Contacto</h2>
-    <p>Si tiene dudas sobre esta política, puede contactarnos en:<br>
-    <strong>Email:</strong> soloappx@gmail.com</p>
+    <h2>6. Para qué usamos los datos</h2>
+    <p>Los datos se usan exclusivamente para que la app funcione: guardar y mostrar tus registros,
+       calcular resúmenes y estadísticas, generar reportes y, si lo activas, respaldar y restaurar
+       tu información. La base es la ejecución del servicio que solicitas y, para la sincronización,
+       tu consentimiento expreso al vincular la cuenta de Google.</p>
+
+    <h2>7. Con quién se comparten</h2>
+    <p>No vendemos, intercambiamos ni transferimos tus datos a terceros. La única salvedad es
+       <strong>Google</strong>, cuando tú activas la sincronización, que actúa como proveedor del
+       almacenamiento en tu propio Drive y se rige por su
+       <a href="https://policies.google.com/privacy">política de privacidad</a>. Tampoco usamos
+       servidores propios: la comunicación es directamente entre tu teléfono y Google Drive.</p>
+
+    <h2>8. Conservación de los datos</h2>
+    <p>Los datos locales se conservan en tu teléfono hasta que los elimines. El respaldo en Drive
+       se conserva mientras exista en tu carpeta de datos de aplicación de Drive y hasta que lo
+       borres desde la app o desde Google Drive.</p>
+
+    <h2>9. Cómo eliminar tus datos</h2>
+    <ul>
+        <li><strong>Datos locales:</strong> Configuración → Eliminar historial (borra viajes, días
+            libres, jornadas pasivas y gastos). También puedes desinstalar la app, lo que elimina
+            todos sus datos locales.</li>
+        <li><strong>Sincronización:</strong> desvincula la cuenta de Google en Configuración →
+            Sincronización. El token se elimina del teléfono.</li>
+        <li><strong>Respaldo en Drive:</strong> puedes borrar la carpeta de datos de la app desde
+            Google Drive, o escribirnos a <strong>soloappx@gmail.com</strong> para solicitar su
+            eliminación. Responderemos en un plazo máximo de 30 días.</li>
+    </ul>
+
+    <h2>10. Seguridad</h2>
+    <p>Los datos se guardan en el almacenamiento privado de la aplicación, protegido por el sistema
+       operativo del teléfono. La sincronización viaja cifrada mediante HTTPS y la autorización se
+       gestiona con OAuth 2.0 de Google. Recomendamos mantener el bloqueo de pantalla activado y
+       no compartir el dispositivo con terceros.</p>
+
+    <h2>11. Tus derechos</h2>
+    <p>De acuerdo con la normativa chilena de protección de datos personales (Ley N° 19.628 y
+       Ley N° 21.719), puedes ejercer los derechos de acceso, rectificación, supresión, oposición
+       y portabilidad de tus datos escribiendo a <strong>soloappx@gmail.com</strong>. También puedes
+       reclamar ante la Agencia de Protección de Datos Personales cuando corresponda.</p>
+
+    <h2>12. Menores de edad</h2>
+    <p>RutaPro está dirigida a personas mayores de 18 años con actividad de conducción o transporte.
+       No recolectamos conscientemente datos de menores de edad.</p>
+
+    <h2>13. Cambios a esta política</h2>
+    <p>Si modificamos esta política, publicaremos la versión actualizada en esta misma página con
+       su fecha de vigencia y, cuando el cambio sea relevante, lo informaremos en la app o en las
+       notas de la tienda. El uso continuado de la app después de un cambio implica su aceptación.</p>
+
+    <h2>14. Contacto</h2>
+    <p>Si tienes dudas sobre esta política o sobre el tratamiento de tus datos:<br>
+       <strong>Email:</strong> soloappx@gmail.com</p>
+
+    <footer>RutaPro · Política de Privacidad · Chile · 2026</footer>
 </body>
 </html>
